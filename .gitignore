@@ -1,0 +1,13 @@
+# Archivos generados por los labs (cada uno los genera corriendo los scripts)
+*.pkl
+*.pt
+*.safetensors
+stolen_env.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
