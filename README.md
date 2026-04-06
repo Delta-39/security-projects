@@ -9,6 +9,7 @@ Labs prácticos de ciberseguridad — ofensivos y defensivos. Cada lab tiene có
 | # | Lab | Tema | Write-up |
 |---|-----|------|----------|
 | 01 | [Model Supply Chain](01-model-supply-chain/) | Pickle deserialization attacks en modelos ML | [Link](https://delta-39.github.io/theD3lt4Protocol/ai-security/lab-supply-chain-modelos/) |
+| 02 | [Agent Jailbreak](02-agent-jailbreak/) | SQL injection, SSRF y prompt injection contra agente AI | [Link](https://delta-39.github.io/theD3lt4Protocol/ai-security/lab-jailbreak-agente/) |
 
 ## Requisitos
 
